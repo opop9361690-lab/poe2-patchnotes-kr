@@ -1,0 +1,385 @@
+{
+  "scope": "정식 출시 이후 핫픽스",
+  "updatedKst": "2026-12-13 12:47",
+  "posts": [
+    {
+      "id": "hotfix-4505",
+      "title": "1.0.0 핫픽스 7",
+      "short": "핫픽스 7",
+      "date": "영문 게시 2026-12-13 12:16 KST",
+      "enUrl": "https://pathofexile2.com/community/post/4505",
+      "koUrl": null,
+      "english": [
+        [
+          "li",
+          "Gemling Mage's \"Lightning Slam\" skill now deals 75% less Damage."
+        ],
+        [
+          "li",
+          "Fixed a bug where some higher tier modifiers on Prospero's Coins were unable to generate."
+        ],
+        [
+          "li",
+          "Fixed a client crash."
+        ],
+        [
+          "li",
+          "Fixed 2 instance crashes."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "local",
+          "blocks": [
+            [
+              "li",
+              "젬링 마법사(Gemling Mage)의 ‘번개 강타(Lightning Slam)’ 스킬이 주는 피해가 75% 감소했습니다."
+            ],
+            [
+              "li",
+              "프로스페로의 주화에 일부 상위 등급 속성이 부여되지 않던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "1건의 클라이언트 충돌을 수정했습니다."
+            ],
+            [
+              "li",
+              "2건의 인스턴스 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotfix-4349",
+      "title": "1.0.0 핫픽스 6",
+      "short": "핫픽스 6",
+      "date": "영문 게시 2026-12-13 10:06 KST",
+      "enUrl": "https://pathofexile2.com/community/post/4349",
+      "koUrl": "https://poe2.kakaogames.com/community/post/4364",
+      "english": [
+        [
+          "li",
+          "Fixed a bug where Ailith was not granting you the power to burn down Breach Hive walls."
+        ],
+        [
+          "li",
+          "Fixed a bug where Vandros' icon was missing on the Atlas UI"
+        ],
+        [
+          "li",
+          "Fixed a login failure on the Path of Exile 2 Epic client."
+        ],
+        [
+          "li",
+          "Fixed 3 instance crashes."
+        ],
+        [
+          "p",
+          "You will need to restart your client to receive the client fixes in this hotfix."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "아일리트가 균열 벌레집의 벽을 불태울 수 있는 능력을 부여하지 않던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "아틀라스 UI에 반드로스의 아이콘이 표시되지 않던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "패스 오브 엑자일 2 에픽게임즈 클라이언트에서 로그인에 실패하던 문제를 수정했습니다."
+            ],
+            [
+              "li",
+              "3건의 인스턴스 충돌을 수정했습니다."
+            ],
+            [
+              "p",
+              "이번 핫픽스에 포함된 클라이언트 수정 사항을 적용하려면 클라이언트를 재시작해야 합니다."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotfix-2941",
+      "title": "1.0.0 핫픽스 5",
+      "short": "핫픽스 5",
+      "date": "영문 게시 2026-12-12 17:31 KST",
+      "enUrl": "https://pathofexile2.com/community/post/2941",
+      "koUrl": "https://poe2.kakaogames.com/community/post/2944",
+      "english": [
+        [
+          "li",
+          "Fixed a bug where some skills in the Lumerius and end of Act 6 boss fight could not be Dodge Rolled."
+        ],
+        [
+          "li",
+          "Igniferis now once again recovers 1 Life for every 0.2 Life Recovery per second from Regeneration every 4 seconds. This, as originally patch noted was intended to be 4 Life every 0.5 seconds, but was actually 4 Life every 0.2 seconds. This is a temporary change until we can correct both values."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "루메리우스 및 6장 마지막 보스와의 전투에서 일부 스킬을 회피 구르기로 피할 수 없었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "이그니페리스가 다시 4초마다 재생으로 인한 초당 생명력 회복 0.2당 생명력을 1 회복합니다. 기존 패치 노트에 명시된 대로 초당 생명력 회복 0.5당 생명력을 4 회복하도록 의도되었으나, 실제로는 0.2당 생명력을 4 회복하고 있었습니다. 두 수치를 모두 수정할 수 있을 때까지 적용되는 임시 변경 사항입니다."
+            ]
+          ]
+        }
+      ],
+      "alternate": {
+        "url": "https://poe2.kakaogames.com/community/post/1838",
+        "text": "이그니페리스가 다시 4초마다 재생으로 인한 초당 생명력 회복 0.2당 생명력을 1 회복합니다. 당초 패치 노트에 명시된 대로 0.5초마다 생명력을 4 회복하도록 의도되었으나, 실제로는 0.2초마다 생명력을 4 회복하고 있었습니다. 두 수치를 모두 수정할 수 있을 때까지 적용되는 임시 변경 사항입니다."
+      }
+    },
+    {
+      "id": "hotfix-2895",
+      "title": "1.0.0 핫픽스 4",
+      "short": "핫픽스 4",
+      "date": "영문 게시 2026-12-12 17:01 KST",
+      "enUrl": "https://pathofexile2.com/community/post/2895",
+      "koUrl": "https://poe2.kakaogames.com/community/post/2903",
+      "english": [
+        [
+          "li",
+          "Reduced the damage Lumerius deals with a number of his abilities in phase 2."
+        ],
+        [
+          "li",
+          "Shroud is temporarily not able to kill enemies with Hits, and cannot inflict damaging ailments."
+        ],
+        [
+          "li",
+          "Fixed a bug where Master at Arms ascendancy couldn't unallocate Manifold Master."
+        ],
+        [
+          "li",
+          "Fixed a Bug where Titan's Hulking Form was increasing the effect of Campaign Character Bonuses."
+        ],
+        [
+          "li",
+          "Fixed a bug where the War Spoils in Kinfolk Bestiary could be empty."
+        ],
+        [
+          "li",
+          "Fixed a bug where Spectral Fire from Fairgraves' Curse Artillery Bow could Ignite."
+        ],
+        [
+          "li",
+          "Fixed a client crash"
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "루메리우스가 2단계에서 사용하는 일부 스킬의 피해를 감소시켰습니다."
+            ],
+            [
+              "li",
+              "연막이 일시적으로 명중하여 적을 처치할 수 없으며, 피해를 주는 상태 이상을 유발할 수 없습니다."
+            ],
+            [
+              "li",
+              "마스터 앳 암즈가 '다재다능한 대가' 전직 패시브 스킬의 할당을 해제할 수 없었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "타이탄의 '육중한 형체' 전직 패시브 스킬이 캠페인 캐릭터 보너스의 효과를 증가시키던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "혈족 야수 우리의 노획물이 비어 있을 수 있었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "'페어그레이브즈의 저주' 포대 활의 영체 화염이 점화를 유발할 수 있었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "1건의 클라이언트 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotfix-2591",
+      "title": "1.0.0 핫픽스 3",
+      "short": "핫픽스 3",
+      "date": "영문 게시 2026-12-12 13:37 KST",
+      "enUrl": "https://pathofexile2.com/community/post/2591",
+      "koUrl": "https://poe2.kakaogames.com/community/post/2601",
+      "english": [
+        [
+          "li",
+          "Fixed a bug where Aftershocks from Earthquake were not dealing damage."
+        ],
+        [
+          "li",
+          "Fixed a bug where Ravenous Swarm would occasionally disable itself when the player moved too far away from a swarm."
+        ],
+        [
+          "li",
+          "Fixed a bug where the Commander spoils of war window would not close once you have collected all the items."
+        ],
+        [
+          "li",
+          "Fix castle faction influence auto navigation in Atlas."
+        ],
+        [
+          "li",
+          "Fixed a bug where party members were not able to exit Conqueror missions during the preparation phase."
+        ],
+        [
+          "li",
+          "Fixed a bug where players could become locked in the boss arena of Ogham Prison if they killed the boss entirely from a distance."
+        ],
+        [
+          "li",
+          "Fixed 7 instance crashes."
+        ],
+        [
+          "li",
+          "Fixed 8 client crashes."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "지진의 여진이 피해를 주지 않던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "플레이어가 무리에서 너무 멀리 떨어지면 간혹 굶주린 무리 스킬이 비활성화되던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "사령관의 '전투의 전리품' 창에서 모든 아이템을 수령한 후에도 창이 닫히지 않던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "아틀라스에서 성의 세력 영향력에 대한 자동 탐색이 정상적으로 작동하지 않던 문제를 수정했습니다."
+            ],
+            [
+              "li",
+              "준비 단계에서 파티원이 정복자 임무를 나갈 수 없었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "오검 감옥의 보스를 원거리에서만 공격하여 처치하면 보스 전투 지역에 갇힐 수 있었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "7건의 인스턴스 충돌을 수정했습니다."
+            ],
+            [
+              "li",
+              "8건의 클라이언트 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotfix-2301",
+      "title": "1.0.0 핫픽스 2",
+      "short": "핫픽스 2",
+      "date": "영문 게시 2026-12-12 09:33 KST",
+      "enUrl": "https://pathofexile2.com/community/post/2301",
+      "koUrl": "https://poe2.kakaogames.com/community/post/2357",
+      "english": [
+        [
+          "li",
+          "Fixed a bug where New Recruit notifications for Conquerors League could also appear in Standard and Early Access Leagues."
+        ],
+        [
+          "li",
+          "Fixed an issue where locking any of your Weapons would display an unusable third Weapon Set."
+        ],
+        [
+          "li",
+          "Fixed 6 instance crashes."
+        ],
+        [
+          "li",
+          "Fixed 2 client crashes."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "레이클라스트의 정복자들 리그의 '신병 사용 가능' 알림이 스탠다드 및 얼리 액세스 리그에서도 표시될 수 있었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "무기를 잠그면 사용할 수 없는 세 번째 무기 세트가 표시되던 문제를 수정했습니다."
+            ],
+            [
+              "li",
+              "6건의 인스턴스 충돌을 수정했습니다."
+            ],
+            [
+              "li",
+              "2건의 클라이언트 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotfix-1956",
+      "title": "1.0.0 핫픽스",
+      "short": "핫픽스 1",
+      "date": "영문 게시 2026-12-12 06:08 KST",
+      "enUrl": "https://pathofexile2.com/community/post/1956",
+      "koUrl": "https://poe2.kakaogames.com/community/post/1996",
+      "english": [
+        [
+          "li",
+          "Fixed 2 client crashes."
+        ],
+        [
+          "li",
+          "Fixed 4 instance crashes."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "2건의 클라이언트 충돌을 수정했습니다."
+            ],
+            [
+              "li",
+              "4건의 인스턴스 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
