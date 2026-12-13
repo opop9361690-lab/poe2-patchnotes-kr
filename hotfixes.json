@@ -1,6 +1,6 @@
 {
   "scope": "정식 출시 이후 핫픽스",
-  "updatedKst": "2026-12-13 12:47",
+  "updatedKst": "2026-12-13 15:19",
   "posts": [
     {
       "id": "hotfix-4505",
@@ -8,7 +8,7 @@
       "short": "핫픽스 7",
       "date": "영문 게시 2026-12-13 12:16 KST",
       "enUrl": "https://pathofexile2.com/community/post/4505",
-      "koUrl": null,
+      "koUrl": "https://poe2.kakaogames.com/community/post/4693",
       "english": [
         [
           "li",
@@ -29,15 +29,15 @@
       ],
       "groups": [
         {
-          "source": "local",
+          "source": "official",
           "blocks": [
             [
               "li",
-              "젬링 마법사(Gemling Mage)의 ‘번개 강타(Lightning Slam)’ 스킬이 주는 피해가 75% 감소했습니다."
+              "마석병 마법사의 '번개 강타' 스킬이 이제 주는 피해가 75% 감폭됩니다."
             ],
             [
               "li",
-              "프로스페로의 주화에 일부 상위 등급 속성이 부여되지 않던 버그를 수정했습니다."
+              "프로스페로의 동전에 일부 상위 등급 속성이 생성되지 않던 버그를 수정했습니다."
             ],
             [
               "li",
