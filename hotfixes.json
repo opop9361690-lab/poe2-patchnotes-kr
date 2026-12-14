@@ -1,7 +1,81 @@
 {
   "scope": "정식 출시 이후 핫픽스",
-  "updatedKst": "2026-12-13 15:19",
+  "updatedKst": "2026-12-14 19:29",
   "posts": [
+    {
+      "id": "hotfix-7232",
+      "title": "1.0.0 핫픽스 9",
+      "short": "핫픽스 9",
+      "date": "영문 게시 2026-12-14 18:07 KST",
+      "enUrl": "https://pathofexile2.com/community/post/7232",
+      "koUrl": "https://poe2.kakaogames.com/community/post/7243",
+      "english": [
+        [
+          "li",
+          "Returning Projectiles copied from Blazing Vortex or Tornado Shot Tornados now deal no damage. There will be a further change in a restart patch to adjust this behaviour."
+        ],
+        [
+          "li",
+          "Fixed a bug where Fragmentation Rounds could cause more Freeze consumption explosions than intended."
+        ],
+        [
+          "li",
+          "Fixed two instance crashes."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "맹렬한 소용돌이 또는 회오리 사격의 회오리로 복제된 투사체가 돌아올 때 이제 피해를 주지 않습니다. 해당 작동 방식을 조정하기 위해 추후 재시작 패치에서 추가 변경이 이루어질 예정입니다."
+            ],
+            [
+              "li",
+              "파편 탄환이 의도한 것보다 더 많은 동결 소모 폭발을 일으킬 수 있었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "2건의 인스턴스 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotfix-6360",
+      "title": "1.0.0 핫픽스 8",
+      "short": "핫픽스 8",
+      "date": "영문 게시 2026-12-14 08:36 KST",
+      "enUrl": "https://pathofexile2.com/community/post/6360",
+      "koUrl": "https://poe2.kakaogames.com/community/post/6372",
+      "english": [
+        [
+          "li",
+          "Fixed an instance crash related to equipping Pale Sovereign's Demand Unique Diamond."
+        ],
+        [
+          "li",
+          "Fixed an instance crash."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "'창백한 군주의 요구' 고유 다이아몬드 장착과 관련된 인스턴스 충돌 1건을 수정했습니다."
+            ],
+            [
+              "li",
+              "1건의 인스턴스 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    },
     {
       "id": "hotfix-4505",
       "title": "1.0.0 핫픽스 7",
