@@ -1,7 +1,179 @@
 {
   "scope": "정식 출시 이후 핫픽스",
-  "updatedKst": "2026-12-14 19:29",
+  "updatedKst": "2026-12-15 17:40",
   "posts": [
+    {
+      "id": "hotfix-9380",
+      "title": "1.0.0b 핫픽스 2",
+      "short": "1.0.0b 핫픽스 2",
+      "date": "영문 게시 2026-12-15 16:20 KST",
+      "enUrl": "https://pathofexile2.com/community/post/9380",
+      "koUrl": "https://poe2.kakaogames.com/community/post/9463",
+      "english": [
+        [
+          "li",
+          "The Vampiric property on Conquerors Troops now only activates if the Troops are in the player's army."
+        ],
+        [
+          "li",
+          "Fixed a bug where some passive skills would not function or could become unallocated when assigned to weapon set III."
+        ],
+        [
+          "li",
+          "Fixed a bug where The Trialmaster could fail to properly stop time."
+        ],
+        [
+          "li",
+          "Fixed a bug where the markers created by the Arbiter of Divinity's storm blink skill could incorrectly persist."
+        ],
+        [
+          "li",
+          "Fixed a bug where Arbiter of Divinity and Arbiter of Ash were not granting Atlas Passive Skill Points for every kill."
+        ],
+        [
+          "li",
+          "Fixed a common client crash."
+        ],
+        [
+          "li",
+          "Fixed a client crash that could occur with Skitterbots."
+        ],
+        [
+          "li",
+          "Fixed a client crash that could occur while using Holyflame Link, granted from \"The Hallowed Monarch\" Unique Helmet."
+        ],
+        [
+          "li",
+          "Fixed a client crash on macOS that occurred when receiving a chat message containing a linked item."
+        ],
+        [
+          "p",
+          "You will need to restart your client to receive the client changes in this hotfix."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "이제 정복자 병력의 흡혈귀 속성은 해당 병력이 플레이어의 군대에 속해 있을 때만 활성화됩니다."
+            ],
+            [
+              "li",
+              "일부 패시브 스킬을 무기 세트 III에 할당하면 작동하지 않거나 할당이 해제될 수 있었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "시련의 대가가 시간을 정상적으로 멈추지 못할 수 있었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "신성의 중재자의 폭풍 점멸 스킬이 생성하는 표식이 비정상적으로 남아 있을 수 있었던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "신성의 중재자와 재의 중재자를 처치할 때마다 아틀라스 패시브 스킬 포인트가 부여되어야 하지만, 일부 처치 시 부여되지 않던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "빈번하게 발생하던 1건의 클라이언트 충돌을 수정했습니다."
+            ],
+            [
+              "li",
+              "원격 기폭 장치와 관련하여 발생할 수 있었던 1건의 클라이언트 충돌을 수정했습니다."
+            ],
+            [
+              "li",
+              "'거룩한 국왕' 고유 투구가 부여하는 신성 화염의 연결 사용 시 발생할 수 있었던 1건의 클라이언트 충돌을 수정했습니다."
+            ]
+          ]
+        },
+        {
+          "source": "local",
+          "blocks": [
+            [
+              "li",
+              "macOS에서 아이템 링크가 포함된 채팅 메시지를 받을 때 발생하던 클라이언트 충돌을 수정했습니다."
+            ]
+          ]
+        },
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "p",
+              "이번 핫픽스에 포함된 클라이언트 변경 사항을 적용하려면 클라이언트를 재시작해야 합니다."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotfix-8957",
+      "title": "1.0.0b 핫픽스",
+      "short": "1.0.0b 핫픽스 1",
+      "date": "영문 게시 2026-12-15 10:20 KST",
+      "enUrl": "https://pathofexile2.com/community/post/8957",
+      "koUrl": "https://poe2.kakaogames.com/community/post/9009",
+      "english": [
+        [
+          "li",
+          "You are now able to reattempt Conquerors battles in Endgame Maps by respawning. Previously players who died in the battle were unable to continue to the mission."
+        ],
+        [
+          "li",
+          "Fixed a bug where The Mutable Star unique body armour granted a larger bonus to effective armour than intended."
+        ],
+        [
+          "li",
+          "Fixed a client crash that could occur when using the Eviscerate skill."
+        ],
+        [
+          "li",
+          "Fixed a client crash related to Conduit of the Stormy Seas."
+        ],
+        [
+          "li",
+          "Fixed 3 instance crashes."
+        ],
+        [
+          "p",
+          "You will need to restart your client to receive the client changes in this hotfix."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "이제 엔드게임 지도에서 부활하여 정복자 전투에 다시 도전할 수 있습니다. 기존에는 전투 중 사망한 플레이어가 임무를 계속 진행할 수 없었습니다."
+            ],
+            [
+              "li",
+              "'변이하는 별' 고유 갑옷이 의도한 것보다 높은 유효 방어도 보너스를 부여하던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "내장 적출 스킬 사용 시 발생할 수 있었던 1건의 클라이언트 충돌을 수정했습니다."
+            ],
+            [
+              "li",
+              "폭풍이 치는 바다의 도관과 관련된 1건의 클라이언트 충돌을 수정했습니다."
+            ],
+            [
+              "li",
+              "3건의 인스턴스 충돌을 수정했습니다."
+            ],
+            [
+              "p",
+              "이번 핫픽스에 포함된 클라이언트 변경 사항을 적용하려면 클라이언트를 재시작해야 합니다."
+            ]
+          ]
+        }
+      ]
+    },
     {
       "id": "hotfix-7232",
       "title": "1.0.0 핫픽스 9",
