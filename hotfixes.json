@@ -1,7 +1,36 @@
 {
   "scope": "정식 출시 이후 핫픽스",
-  "updatedKst": "2026-12-15 17:40",
+  "updatedKst": "2026-12-16 07:49",
   "posts": [
+    {
+      "id": "hotfix-10735",
+      "title": "1.0.0b 핫픽스 3",
+      "short": "1.0.0b 핫픽스 3",
+      "date": "영문 게시 2026-12-16 07:27 KST",
+      "enUrl": "https://pathofexile2.com/community/post/10735",
+      "koUrl": "https://poe2.kakaogames.com/community/post/10739",
+      "english": [
+        [
+          "li",
+          "Fixed a rare bug where the Burning Monolith could fail to complete on the Atlas."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "일부 환경에서 아틀라스에서 불타는 거석이 완료 처리되지 않을 수 있었던 버그를 수정했습니다."
+            ]
+          ]
+        }
+      ],
+      "alternate": {
+        "url": "https://poe2.kakaogames.com/community/post/10737",
+        "text": "간헐적으로 아틀라스 내 불타는 거석이 완료 처리되지 않을 수 있었던 버그를 수정했습니다."
+      }
+    },
     {
       "id": "hotfix-9380",
       "title": "1.0.0b 핫픽스 2",
