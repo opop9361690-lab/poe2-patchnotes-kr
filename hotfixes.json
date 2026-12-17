@@ -1,7 +1,81 @@
 {
   "scope": "정식 출시 이후 핫픽스",
-  "updatedKst": "2026-12-16 07:49",
+  "updatedKst": "2026-12-17 17:56",
   "posts": [
+    {
+      "id": "hotfix-13417",
+      "title": "1.0.0c 핫픽스 2",
+      "short": "1.0.0c 핫픽스 2",
+      "date": "영문 게시 2026-12-17 13:55 KST",
+      "enUrl": "https://pathofexile2.com/community/post/13417",
+      "koUrl": "https://poe2.kakaogames.com/community/post/13424",
+      "english": [
+        [
+          "li",
+          "Fixed a bug where Melting Maelstrom's self-damage could be blocked."
+        ],
+        [
+          "li",
+          "Fixed a bug where The Vermin Lord could be damaged earlier than intended."
+        ],
+        [
+          "li",
+          "Fixed an instance crash."
+        ],
+        [
+          "li",
+          "Fixed an instance crash that could occur when viewing the endgame map after migrating from another league."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "녹아내리는 소용돌이로 인해 자신이 받는 피해를 막을 수 있던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "의도한 시점보다 일찍 역병동물 군주에게 피해를 줄 수 있던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "인스턴스 충돌 1건을 수정했습니다."
+            ],
+            [
+              "li",
+              "다른 리그에서 이전한 후 엔드게임 지도를 볼 때 발생할 수 있던 인스턴스 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotfix-13080",
+      "title": "1.0.0c 핫픽스",
+      "short": "1.0.0c 핫픽스 1",
+      "date": "영문 게시 2026-12-17 11:00 KST",
+      "enUrl": "https://pathofexile2.com/community/post/13080",
+      "koUrl": "https://poe2.kakaogames.com/community/post/13161",
+      "english": [
+        [
+          "li",
+          "Fixed an instance crash introduced in 1.0.0c."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "1.0.0c 패치에서 소개된 1건의 인스턴스 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    },
     {
       "id": "hotfix-10735",
       "title": "1.0.0b 핫픽스 3",
