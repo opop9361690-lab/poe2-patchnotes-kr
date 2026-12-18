@@ -1,14 +1,128 @@
 {
   "scope": "정식 출시 이후 핫픽스",
-  "updatedKst": "2026-12-17 19:49",
+  "updatedKst": "2026-12-18 17:37",
   "posts": [
+    {
+      "id": "hotfix-15409",
+      "title": "1.0.0c 핫픽스 5",
+      "short": "1.0.0c 핫픽스 5",
+      "date": "영문 게시 2026-12-18 12:00 KST",
+      "enUrl": "https://pathofexile2.com/community/post/15409",
+      "koUrl": "https://poe2.kakaogames.com/community/post/15423",
+      "english": [
+        [
+          "li",
+          "Invading Citadel Bosses from Civil Contentment are no longer respawned if you die when fighting the Map Boss."
+        ],
+        [
+          "li",
+          "Players were unintentionally able to go below the expected minimum enemy army power for endgame. This has been changed so enemy army power can never go below 1800."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "이제 지도 보스와의 전투 중 사망하더라도 '시민의 만족'으로 인해 침공한 성채 보스가 다시 등장하지 않습니다."
+            ],
+            [
+              "li",
+              "엔드게임에서 적 군대 위력이 의도한 최솟값보다 낮아질 수 있던 문제를 수정했습니다. 이제 적 군대 위력은 1,800 미만으로 감소하지 않습니다."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotfix-15301",
+      "title": "1.0.0c 핫픽스 4",
+      "short": "1.0.0c 핫픽스 4",
+      "date": "영문 게시 2026-12-18 10:42 KST",
+      "enUrl": "https://pathofexile2.com/community/post/15301",
+      "koUrl": "https://poe2.kakaogames.com/community/post/15322",
+      "english": [
+        [
+          "li",
+          "Fixed a bug where Cyclone would ignore chilled ground."
+        ],
+        [
+          "li",
+          "Fixed a bug where Cyclone would have some elements visually missing."
+        ],
+        [
+          "li",
+          "Fixed a bug where The Vermin Lord could get stuck when emerging."
+        ],
+        [
+          "li",
+          "Fixed a bug where the final Act 6 Boss fight was not granting Flask Charges between phases."
+        ],
+        [
+          "li",
+          "Fixed a bug where an ability would linger and still deal damage after visually disappearing in Phase 3 of the final Act 6 Boss fight."
+        ],
+        [
+          "li",
+          "The Unique Flask Cradle of Blood now cannot be used more than once per second. This will not be described on the Flask itself, the description will be updated when the next Restart patch occurs."
+        ],
+        [
+          "li",
+          "Fixed 3 client crashes."
+        ],
+        [
+          "li",
+          "Fixed an instance crash."
+        ]
+      ],
+      "groups": [
+        {
+          "source": "official",
+          "blocks": [
+            [
+              "li",
+              "회오리바람이 얼음 지대를 무시하던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "회오리바람의 일부 시각 효과가 표시되지 않던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "역병동물 군주가 등장하는 도중 움직이지 못할 수 있던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "6장 최종 보스와의 전투에서 단계 전환 시 플라스크 충전이 부여되지 않던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "6장 최종 보스와의 전투 3단계에서 특정 스킬의 시각 효과가 사라진 후에도 피해를 계속 주던 버그를 수정했습니다."
+            ],
+            [
+              "li",
+              "이제 피의 요람 고유 플라스크는 1초에 한 번만 사용할 수 있습니다. 해당 변경 사항은 현재 플라스크 설명에 표시되지 않으며, 다음 서버 재시작 패치 시 설명에 반영될 예정입니다."
+            ],
+            [
+              "li",
+              "3건의 클라이언트 충돌을 수정했습니다."
+            ],
+            [
+              "li",
+              "1건의 인스턴스 충돌을 수정했습니다."
+            ]
+          ]
+        }
+      ]
+    },
     {
       "id": "hotfix-13854",
       "title": "1.0.0c 핫픽스 3",
       "short": "1.0.0c 핫픽스 3",
       "date": "영문 게시 2026-12-17 19:27 KST",
       "enUrl": "https://pathofexile2.com/community/post/13854",
-      "koUrl": null,
+      "koUrl": "https://poe2.kakaogames.com/community/post/15313",
       "english": [
         [
           "li",
@@ -25,19 +139,19 @@
       ],
       "groups": [
         {
-          "source": "local",
+          "source": "official",
           "blocks": [
             [
               "li",
-              "콘솔과 저사양 PC에서 텍스처가 메모리에서 해제될 수 있던 버그를 수정했습니다."
+              "콘솔 및 저사양 PC에서 텍스처가 예기치 않게 언로드될 수 있던 버그를 수정했습니다."
             ],
             [
               "li",
-              "인스턴스 충돌 1건을 수정했습니다."
+              "1건의 인스턴스 충돌을 수정했습니다."
             ],
             [
               "p",
-              "이번 핫픽스에 포함된 클라이언트 변경 사항을 적용하려면 클라이언트를 재시작해야 합니다."
+              "이번 핫픽스의 클라이언트 변경 사항을 적용하려면 클라이언트를 재시작해야 합니다."
             ]
           ]
         }
